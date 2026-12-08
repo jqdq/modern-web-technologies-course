@@ -34,10 +34,6 @@ You should end up with a zip file of a structure similar to this:
 
 ```
 flask-extended
-|-- models
-|   |-- init_db.py
-|   |-- user.py
-|   |-- ...
 |-- templates
 |   |-- auth
 |   |   |-- login.html
@@ -47,6 +43,7 @@ flask-extended
 |   |-- ...
 |-- static
 |-- app.py
+|-- setup_db.py
 |-- auth.py
 |-- ...
 ```
@@ -91,7 +88,7 @@ You can also navigate into the folder using `cd your_project_folder` and run `ls
 ~ $ cd flask-extended
 
 ~/flask-extended $ ls
-README.md  __pycache__  app.py  auth.py  models  movie_ratings.py  static  templates
+README.md  __pycache__  app.py  auth.py  movie_ratings.py  static  templates
 
 ~/flask-extended $ cd ..
 
@@ -144,7 +141,7 @@ Save the `/home/username/.virtualenvs/my-virtualenv/` part - you'll need it late
 You can install your project's dependencies using `pip`. If the you didn't add any extra dependencies (compared to the `flask-extended` project), you can install them using the following command:
 
 ```bash
-pip install Flask Flask-WTF Flask-SQLAlchemy
+pip install Flask Flask-WTF
 ```
 
 ### Configuring the app
@@ -203,7 +200,7 @@ cd ~/your_project_folder
 Now, run the following command to create the database (this assumes you built your project similar to `flask-extended`):
 
 ```bash
-python app.py setup
+python setup_db.py
 ```
 
 This will create a new `instance` folder with a fresh database.
