@@ -141,16 +141,9 @@ Self-contained. Work in a new folder.
   least 40; green/yellow/gray with duplicates scored correctly (APPLE/PUPPY);
   invalid input does not use a guess; win/loss with the answer revealed on loss;
   New game; no console errors.
-- A visible, labelled input (`aria-label` or `placeholder`) and a submit
-  button; Enter submits; input disabled at the end.
+- A visible, labelled input (`aria-label` or `placeholder`) and a submit button; Enter submits; input disabled at the end.
 - Each tile's `aria-label` includes its letter and state.
 - A `?answer=apple` hook for testing.
-- Selenium MCP connected in `/mcps` and used on the game.
-- A skill at `.opencode/skills/play-wordle/SKILL.md` (or
-  `.agents/skills/play-wordle/SKILL.md`) with `name` and a `description` that
-  says when to use it; a procedure using `open_browser`, `open_url`,
-  `get_interactive_elements`, `type_into_element`, `click_element`,
-  `get_accessibility_tree`/`get_page_text`, `take_screenshot`; a Wordle strategy;
-  a rule forbidding reading the answer; a "done" report with guesses, attempts,
-  result, and screenshots.
+- A skill at `.opencode/skills/wordle-words/SKILL.md` (or
+  `.agents/skills/wordle-words/SKILL.md`) with `name` and a `description` that says when to use it and a description of how the agent should choose additional words for wordle.
 - Session transcript: run `/export` inside the session
