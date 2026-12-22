@@ -71,8 +71,8 @@ Start the session in the folder you want to work in, then stay in this interface
    fork, `/sessions`.
 6. **`AGENTS.md`.** Commands, gotchas, decisions; keep it short; nested files;
    `CLAUDE.md` fallback.
-7. **MCP.** Add Selenium, `/mcps`, open the tic-tac-toe, play 0-1-4-2-8,
-   screenshot. Tool schemas cost context; servers run code.
+7. **MCP.** Add Selenium, `/mcps`. Ask the agent to test the app. Tool
+   schemas cost context; servers run code.
 8. **Skills.** Matt Pocock's set; open `.agents/skills/skill-demo/SKILL.md`;
    name/description/body; copy it and make a small unrelated skill.
 9. **Turpentine.** `AGENTS.md`, skills, MCP; one small issue; review; commit.
@@ -141,7 +141,8 @@ Self-contained. Work in a new folder.
   least 40; green/yellow/gray with duplicates scored correctly (APPLE/PUPPY);
   invalid input does not use a guess; win/loss with the answer revealed on loss;
   New game; no console errors.
-- A visible input and submit button; Enter submits; input disabled at the end.
+- A visible, labelled input (`aria-label` or `placeholder`) and a submit
+  button; Enter submits; input disabled at the end.
 - Each tile's `aria-label` includes its letter and state.
 - A `?answer=apple` hook for testing.
 - Selenium MCP connected in `/mcps` and used on the game.
